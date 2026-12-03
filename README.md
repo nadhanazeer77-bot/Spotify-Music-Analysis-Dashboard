@@ -1,3 +1,4 @@
+<img width="1017" height="667" alt="SPOTIFY" src="https://github.com/user-attachments/assets/d006d69e-40f5-44ca-81d6-3e3f56b092a7" />
 # 🎧 Spotify Music Analysis Dashboard – Excel
 
 ## 📌 Project Overview
